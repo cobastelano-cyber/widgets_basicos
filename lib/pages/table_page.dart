@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:widgets_basicos/widgets/background.dart';
+import 'package:widgets_basicos/widgets/card_table.dart';
 import 'package:widgets_basicos/widgets/custom_bottom_navigationBar.dart';
+import 'package:widgets_basicos/widgets/titulo.dart';
 
 
 class TablePage extends StatelessWidget {
@@ -20,6 +22,16 @@ class TablePage extends StatelessWidget {
       body: Stack(
         children: [
           BackgroundTable(),
+          ListView(
+            children: [
+              Column(
+                children: [
+                  Titulo(),
+                  CardTable(),
+                ],
+              ),
+            ],
+          )
 
         ],
       ),
